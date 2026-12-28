@@ -70,8 +70,9 @@ def test_validate_market_data_detects_violations():
 
 
 def test_validate_market_data_strict_mode():
+    ts = datetime(2026, 10, 26, 9, 15, tzinfo=timezone.utc)
     df = pd.DataFrame({
-        "timestamp": [datetime.now(), datetime.now()],
+        "timestamp": [ts, ts],
         "open": [100.0, 101.0],
         "high": [105.0, 106.0],
         "low": [95.0, 96.0],

@@ -47,6 +47,7 @@ dependencies = [
     "yfinance>=0.2.40",
     "joblib>=1.4",
     "psutil>=5.9",
+    "hmmlearn>=0.3.3",
 ]
 
 [project.optional-dependencies]
