@@ -1,0 +1,22 @@
+{
+  "id":"tradeintel-phase14-nse-corporate-breadth-v1",
+  "historical_source":"Phase 11 2021 archive. Freeze issuer sample using only twenty calendar slots through 2021-04-16. Require the same EQ symbol and INE ISIN in all twenty slots, and a coherent close reference on every adjacent date. No current master or post-anchor participation filter.",
+  "universe_anchor":"2021-04-16",
+  "period":["2021-04-19","2021-07-30"],
+  "held_out_conditional_window":["2021-10-18","2021-10-29"],
+  "stage_sizes":[25,100,250],
+  "stage_gate":"At a cumulative checkpoint require HTTP/schema success on at least 90% of sampled issuers and at least 90% valid ticker/ISIN/dissemination ordering among nonempty events. Shape-valid empty results are not evidence that no filings actually occurred. Stop on an access denial or four consecutive failures; no follow-on querying the restricted host.",
+  "stratification":"Historical mean daily rupee turnover quintiles, deterministic SHA-256 order within each quintile. Five per quintile in A, 20 each in B, 50 each in C. Price is not a market-cap proxy. Dates with missing historical classifications stay unknown. Exclude the three Phase 13 issuers from primary analysis.",
+  "minimum_date_clusters":100,
+  "minimum_paired_coverage":0.80,
+  "familywise_alpha":0.05,
+  "horizons":[1,3,5,10,20],
+  "primary_families":["earnings_acceleration","earnings_deterioration","margin_expansion","margin_contraction","material_order","rating_upgrade","rating_downgrade","promoter_transaction","repeated_positive","event_volatility","post_announcement_drift"],
+  "sign_rules":"Earnings acceleration or deterioration needs two previously disseminated comparable YoY growth rates, same original consolidated scope; signed change at least 5 pp. Margin expansion or contraction needs at least 1 pp change versus prior-year original quarter. Orders require explicit named issuer award or order won. Rating case requires explicit upgrade or downgrade. Promoter transaction requires explicit promoter acquisition or disposal. Repeat positive needs two distinct attachments with explicit positive implications in trailing 20 regular slots, with the last event at the current bundle. Volatility and drift are results and explicitly classified events only. No generic appointments, headline sentiment or source proxy becomes a direction claim.",
+  "conditional_families":["delivery_increase_after_material","compression_before_material","earnings_acceleration_low_vol","relative_strength_after_positive_results","unusual_volume_after_material"],
+  "conditional_rule":"Minimum 100 distinct eligible dates and matching availability within the separately reserved later window. Pre-event compression uses prior trailing 5/20 volatility ratio below 0.70. Post-event delivery and volume require the first observed complete post-announcement session and defer entry to its next regular open. Relative strength requires materially positive results and at least one completed post-event session. No scoring on exposed Phase12 windows.",
+  "target":"Earliest next regular 09:00 IST cutoff strictly after official dissemination. Start at that day's official open and exit at Hth regular close. Require coherent complete OHLC path; exclude uncertain lineages. Retrospective source clocks are not strict live observations.",
+  "controls":"Five nearest prior-origin low-volatility/liquidity factor percentiles, excluding every issuer with an eligible event on that entry date and the event issuer. Choose before observing labels; drop event if any control label is missing. Use date-equal averages, separate era and timing buckets, no backfill.",
+  "multiple_tests":"Bonferroni primary alpha 0.05/(11*5) and block max(5,H); report explicitly unavailable confidence bounds under 100 non-overlapping date clusters or insufficient coverage. Interaction slices are descriptive with predeclared cross-sectional median liquidity and volatility, signed momentum, and existing market regime.",
+  "resource":{"wall_seconds":3600,"minimum_seconds_between_requests":2,"each_file_bytes":2500000,"max_threads":2,"job_commit_limit":4294967296}
+}

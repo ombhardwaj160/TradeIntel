@@ -1,0 +1,168 @@
+{
+  "schema": "tradeintel-phase11-research-registry-v1",
+  "protected_december_selection": false,
+  "fit_attempts": 7,
+  "entries": [
+    {
+      "id": "archive",
+      "status": "completed",
+      "regular_sessions": 1000
+    },
+    {
+      "id": "V2-fixed-horizon",
+      "status": "completed",
+      "origins": 107,
+      "score_type": "retrospective zero-fit"
+    },
+    {
+      "id": "absolute-direction-confidence",
+      "status": "completed",
+      "direction_improvement": false
+    },
+    {
+      "id": "cash-replay",
+      "status": "completed",
+      "execution": "scenario only"
+    },
+    {
+      "id": "v3-seven-exploratory",
+      "status": "completed_no_candidate_accepted",
+      "approved": true,
+      "attempted": 7,
+      "completed": 7,
+      "protocol_sha256": "97a08eea71a63e9acb8d1e06044e4e80d388d76c8b4ec6db01cc74e43fdcd942",
+      "receipt": "V3_TRAINING_RECEIPT.json",
+      "automatic_promotion": false
+    },
+    {
+      "id": "V2-ranker-forward",
+      "status": "draft_unapproved",
+      "fixed_sessions": 80
+    },
+    {
+      "id": "lowvol-liquidity-forward",
+      "status": "draft_unapproved",
+      "fixed_sessions": 80
+    },
+    {
+      "id": "phase12-retrospective-delivery",
+      "status": "completed",
+      "matched_rows": 106143,
+      "strict_clock_rows": 0
+    },
+    {
+      "id": "phase12-feature-increment",
+      "status": "completed_none_accepted",
+      "design_sha256": "400cacf437eeb5cb7fb5032c5ee350abffa1794aed9d6a47fb1a57d679a8fac2"
+    },
+    {
+      "id": "phase12-probability-diagnostics",
+      "status": "completed_zero_fit"
+    },
+    {
+      "id": "phase12-three-way-80-session",
+      "status": "draft_blocked",
+      "fixed_sessions": 80
+    },
+    {
+      "id": "phase13-corporate-event-pilot",
+      "status": "completed_descriptive_no_candidate",
+      "design_sha256": "e07a820785000aac395fddec576f76559fc047f63132e9ce83e1272db0d32c2b"
+    },
+    {
+      "id": "phase13-financial-vintage-probe",
+      "status": "completed_limited",
+      "complete_xbrl_revenue_profit": 0
+    },
+    {
+      "id": "phase13-global-vix-pilot",
+      "status": "completed_no_edge",
+      "dates": 15
+    },
+    {
+      "id": "phase13-prospective-recheck",
+      "status": "draft_blocked",
+      "previous_draft_sha256": "aec088e8775b08cb60aeb00296788f6956f978476fe23a64c589465ef93c470d"
+    },
+    {
+      "id": "phase14-corporate-issuer-stage-a",
+      "status": "quality_gate_failed_clean_checkpoint",
+      "stage_a_issuers": 25,
+      "ordered_source_isin_rows": 345,
+      "total_rows": 511,
+      "strict_rows": 0
+    },
+    {
+      "id": "phase14-matched-event-hypotheses",
+      "status": "insufficient_independent_dates",
+      "max_matched_dates": 27,
+      "fit_attempts": 0,
+      "v4_candidate": false
+    },
+    {
+      "id": "phase14-conditional-reserve",
+      "status": "unopened_calendar_cannot_meet_protocol",
+      "sessions": 10
+    },
+    {
+      "id": "phase14-global-vintage-thursday-diagnostic",
+      "status": "below_same_date_not_up_baseline",
+      "dates_per_series": 14,
+      "fit_attempts": 0
+    },
+    {
+      "id": "phase14-source-receipt-collector",
+      "status": "verified_local_intake_unattended_activation_unsigned"
+    },
+    {
+      "id": "phase14-v2-80-session-prospective",
+      "status": "blocked",
+      "approval": null,
+      "predictions": 0
+    },
+    {
+      "id": "phase15-fixed-collaboration",
+      "status": "complete_exploratory_unqualified",
+      "independent_dates": 60,
+      "labelled_stock_dates": 88387,
+      "registered_methods": 5,
+      "fit_attempts": 0,
+      "qualified": 0
+    },
+    {
+      "id": "phase15-reliability-weighting",
+      "status": "equal_weight_fallback",
+      "verified_prior_origins": 0
+    },
+    {
+      "id": "phase15-stacking",
+      "status": "not_justified",
+      "fit_authorized": false
+    },
+    {
+      "id": "phase15-cash-replay",
+      "status": "no_affordable_top1_proposals",
+      "executed": 0,
+      "capital_inr": 1000
+    }
+  ],
+  "promotion": "manual only",
+  "governance": {
+    "minimum_independent_matured_origins": 120,
+    "minimum_outcomes": 3000,
+    "cooldown_origins": 20,
+    "unsuccessful_limit": 3,
+    "phase6_budget_exhausted": true
+  },
+  "phase12": {
+    "fits_attempted": 0,
+    "eligible_v4": false,
+    "prospective_activated": false
+  },
+  "phase13": {
+    "fits_attempted": 0,
+    "eligible_v4": false,
+    "prospective_activated": false,
+    "strict_events": 0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "tradeintel-phase13-three-issuer-event-pilot-v1",
+  "issuers": {"TCS":"532540","INFY":"500209","RELIANCE":"500325"},
+  "pre_score_correction": "Corrected BSE TCS scrip from 500570 to 532540 before any scoring. Initial BSE request returned 403 and supplied no data; make no further calls to the denied BSE API host.",
+  "event_window": ["2021-04-19","2021-07-30"],
+  "hypotheses": ["Issuer events with earnings, orders or explicitly adverse changes may move next-session open-to-close returns relative to a same-date stock-only comparison.",
+    "Public US volatility may inform Indian next-session direction and volatility only when its reported value is demonstrably known before the decision.",
+    "After-cost opportunity is a separate question. Current charges and as-traded daily marks support scenario analysis only."],
+  "timing": "Exchange dissemination time when given, using Asia/Kolkata. Entry is next registered regular open whose 09:00 IST cutoff is strictly after authenticated dissemination. Market-hours announcements cannot use the same opening print. Strict forward eligibility additionally needs a contemporaneous observed-at receipt before cutoff; retrospective records cannot satisfy it.",
+  "targets": "H=1,3,5,10,20 regular sessions, next official open to Hth official close. Preserve exact identity and prior-close continuity. Controls: equal average of five nearest same-date liquidity/volatility factor percentile stocks with matching valid prices, excluding all three sampled issuers. Compare with all matched eligible NSE cash stocks descriptively. No future outcome screening of event selection.",
+  "controls": "Collapse same-issuer, same-entry events into one event bundle; report exchange publication buckets separately, and drop repeated issuer positions until the prior H-window end for independently spaced diagnostics. At least 30 date clusters and H-aware blocks are required before a confidence claim; control family comparisons across five horizons by predeclared 0.01 alpha. No model fits or ranking selection.",
+  "qualification": "Need observed clocks, matched price lineage, independent dates and paired improvement beyond the frozen stock-only baseline. An exploratory positive result cannot select V4.",
+  "source_limits": {"max_bytes_each":2500000,"request_spacing_seconds":2,"stop_host_on":[401,403,429],"budget_inr":0}
+}

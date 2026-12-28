@@ -1,0 +1,11 @@
+{
+  "id":"tradeintel-phase14-manual-evidence-receipts-v1",
+  "status":"fixture_only_unsigned",
+  "activation_authorized":false,
+  "coverage":["announcement","financial_result","corporate_action","security_master","delivery","market_context","correction"],
+  "clock":"Assign observed UTC to the first complete payload handed to the collector. Published-at must be authenticated independently. A missing original publication clock stays null. Archived material cannot backdate the actual receipt.",
+  "archive":"Immutable SHA-256 payload plus per-record source, provider ID, publication clock, observed clock, receipt ID and optional exact predecessor. NTFS exclusive hard-link publish. Repeat content retains its first observation. Corrections preserve both originals.",
+  "admission":"Require date-aware publication <= real observed < configured India prediction cutoff. Security identity, action lineage, schema and source entitlement checks are additional gates outside this low-level receipt function.",
+  "operating_contract":"All fixture tests use a temporary local directory and a test clock. Before any real capture validate provider terms, host allowlist, approved D: root and trusted wall clock. Require separate approval before unattended capture. No network daemon, scheduler or production ledger integration.",
+  "budget":{"file_limit_bytes":2500000,"currency":"INR","paid_sources":false}
+}

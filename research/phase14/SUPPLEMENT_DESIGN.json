@@ -1,0 +1,16 @@
+{
+  "id": "tradeintel-phase14-bounded-source-supplement-v1",
+  "filings": {
+    "selection": "First admitted Stage A issuer in fixed order from each turnover quintile",
+    "period_ends": ["30-Jun-2020", "31-Mar-2021", "30-Jun-2021"],
+    "first_vintage": "Earliest source-stamped consolidated non-cumulative record for that quarter. Reject an explicit revision or absent or mismatched ISIN rather than substituting a later filing.",
+    "verification": "Existing strict Phase 13 XBRL context validator. Compare only on linked, verified, consistent original facts. No issuer estimates used."
+  },
+  "global": {
+    "series": ["VIXCLS", "NASDAQCOM"],
+    "session_anchors": "Every Thursday 2021-04-22 through 2021-07-29; restrict to actual archive sessions",
+    "requested_vintage": "Two calendar days before anchor. Require exact vintage header; last two finite observations no later than requested vintage.",
+    "rules": "Down VIX / up NASDAQ implies market UP, compared to prior-date breadth > 50 percent and same-sample always UP / NOT UP. Compute Spearman of change versus intraday cross-sectional return dispersion. No optimization, fitting or inference of live observation in 2021."
+  },
+  "safeguards": "Source receipts and links retained on D. At most 48 requests, no retries, 2 seconds apart. Stop further requests to denied sources or sources with four successive failures, including restriction via redirects. Retain the frozen Phase 14 stage rejection."
+}

@@ -1,0 +1,136 @@
+{
+  "buckets": [
+    {
+      "Bucket": "<50%",
+      "Count": 2905,
+      "Avg Predicted Prob (%)": 47.9,
+      "Actual Positive Rate (%)": 56.28,
+      "Avg Gross Return (%)": 0.69,
+      "Avg Net Return (%)": 0.37,
+      "Brier Score": 0.2539
+    },
+    {
+      "Bucket": "50\u201355%",
+      "Count": 5011,
+      "Avg Predicted Prob (%)": 52.6,
+      "Actual Positive Rate (%)": 53.06,
+      "Avg Gross Return (%)": 0.21,
+      "Avg Net Return (%)": -0.11,
+      "Brier Score": 0.2497
+    },
+    {
+      "Bucket": "55\u201360%",
+      "Count": 1764,
+      "Avg Predicted Prob (%)": 56.2,
+      "Actual Positive Rate (%)": 49.04,
+      "Avg Gross Return (%)": -0.01,
+      "Avg Net Return (%)": -0.33,
+      "Brier Score": 0.2556
+    }
+  ],
+  "brier_summary": {
+    "model_brier": 0.252,
+    "base_brier": 0.2489,
+    "brier_skill_score": -0.0125
+  },
+  "quintile_performance": {
+    "top_5_gross": 0.26,
+    "top_5_net": -0.07,
+    "top_10_gross": 0.29,
+    "top_10_net": -0.03,
+    "universe_gross": 0.32,
+    "universe_net": -0.01,
+    "bot_10_gross": 0.34,
+    "bot_10_net": 0.02,
+    "bot_5_gross": 0.39,
+    "bot_5_net": 0.07
+  },
+  "factor_correlations": [
+    {
+      "Factor": "composite_score",
+      "Spearman IC": -0.0689
+    },
+    {
+      "Factor": "relative_strength",
+      "Spearman IC": -0.1497
+    },
+    {
+      "Factor": "momentum",
+      "Spearman IC": -0.0041
+    },
+    {
+      "Factor": "trend_quality",
+      "Spearman IC": -0.0169
+    },
+    {
+      "Factor": "sector_strength",
+      "Spearman IC": NaN
+    },
+    {
+      "Factor": "volume_confirmation",
+      "Spearman IC": 0.0038
+    },
+    {
+      "Factor": "price_structure",
+      "Spearman IC": -0.0158
+    },
+    {
+      "Factor": "regime_compatibility",
+      "Spearman IC": NaN
+    },
+    {
+      "Factor": "risk_reward",
+      "Spearman IC": -0.0186
+    }
+  ],
+  "regime_stats": [
+    {
+      "Regime": "SIDEWAYS",
+      "Observations": 2400,
+      "Win Rate (%)": 48.79,
+      "Avg Gross (%)": -0.1,
+      "Avg Net (%)": -0.42,
+      "Profit Factor": 0.92
+    },
+    {
+      "Regime": "BULLISH",
+      "Observations": 2820,
+      "Win Rate (%)": 58.51,
+      "Avg Gross (%)": 0.78,
+      "Avg Net (%)": 0.46,
+      "Profit Factor": 1.89
+    },
+    {
+      "Regime": "STRONG_BULLISH",
+      "Observations": 2120,
+      "Win Rate (%)": 61.37,
+      "Avg Gross (%)": 0.99,
+      "Avg Net (%)": 0.67,
+      "Profit Factor": 2.31
+    },
+    {
+      "Regime": "BEARISH",
+      "Observations": 900,
+      "Win Rate (%)": 37.33,
+      "Avg Gross (%)": -1.19,
+      "Avg Net (%)": -1.51,
+      "Profit Factor": 0.45
+    },
+    {
+      "Regime": "HIGH_VOLATILITY_UNCERTAIN",
+      "Observations": 1140,
+      "Win Rate (%)": 48.86,
+      "Avg Gross (%)": 0.09,
+      "Avg Net (%)": -0.23,
+      "Profit Factor": 1.04
+    },
+    {
+      "Regime": "STRONG_BEARISH",
+      "Observations": 300,
+      "Win Rate (%)": 48.0,
+      "Avg Gross (%)": -0.14,
+      "Avg Net (%)": -0.46,
+      "Profit Factor": 0.92
+    }
+  ]
+}

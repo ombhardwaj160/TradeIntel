@@ -1,0 +1,18 @@
+{
+  "id": "tradeintel-phase12-horizon-targets-v1",
+  "status": "retrospective_zero_fit_only",
+  "horizons_regular_sessions": [1, 3, 5, 10, 20],
+  "origin": "Features through close of regular cash session S. Strict prospective inputs must be independently observed before 09:00 IST on the entry session.",
+  "entry": "Official next regular session open O[S+1], as a price label. Actual execution requires separate timestamped fills and fee evidence.",
+  "exit": "Official close C[S+H], regular NSE cash. After 7 December 2026, use dated verified CAS applicability and validated final output. Special session and halt definitions require separate admission.",
+  "return_target": "C[S+H]/O[S+1]-1. Preserve official as-traded basis without dividends.",
+  "direction_target": "1 if return_target > 0 else 0. Missing labels never funded or converted to zero.",
+  "downside_target": "Negative excursion: min official lows from S+1 through S+H divided by entry open minus one. Qualify as a daily-mark risk label only; no stop or limit ordering inferred from OHLC. A future 10th-percentile model is a separate fit.",
+  "maturity": "Later of next calendar day at 08:00 IST following the exit session or independently verified final archive first observation. Retrospective panel vintages are explicitly non-prospective.",
+  "continuity": "Require declared same exchange, EQ series, ISIN and symbol, continuous official prior-close evidence, present volume and valid OHLC in all label sessions. Disputed actions, alias changes, halts, missing closes, and unverified quote bases invalidate the label. No horizon can skip a missing calendar slot or use estimates.",
+  "purge": "For each H purge every training origin whose inclusive entry–exit interval overlaps a development or evaluation interval. Preserve grouped market dates. Embargo at least H complete exchange sessions before the next partition. Recheck exact endpoints once the calendar is sealed.",
+  "uncertainty": "Use date-equal aggregation, block length at least max(5,H) and report anchor-fixed nonoverlapping origin counts. Sparse independent counts limit longer-horizon claims. No cross-stock independence assumption.",
+  "dataset": "See STUDY_RECEIPT.json for verified hash and path to feature_and_targets.parquet.",
+  "production": false,
+  "fit_authorized": false
+}

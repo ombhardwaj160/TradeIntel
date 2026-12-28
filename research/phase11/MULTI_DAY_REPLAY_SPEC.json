@@ -1,0 +1,12 @@
+{
+  "id": "phase11-multiday-cash-replay-scenario-v1",
+  "purpose": "Independent portfolio scenario extending the registered H1 replay. This uses historical OHLC marks and a current tariff model, never paper P&L or actual execution.",
+  "held_sessions": [3, 5, 10, 20, 60],
+  "origins": [0, 107],
+  "capital_inr": [500, 1000, 5000, 10000, 100000],
+  "policies": ["top3_nonoverlap", "top3_weekly", "no_trade"],
+  "selection": "Each condition uses the unchanged frozen V2 Ranker top three in its fixed origin slate. Origins participate every H slots or every fifth slot from zero. No outcome-conditioned substitution, compounded position budget or cash reuse before modeled T+1.",
+  "calendar": "Scheduled newest eligible position exits on the Hth close counting entry as one. Stop first if touched, and actual official session open mark when it crosses the stop. Do not continue through an unverified or missing open position. Complete remaining holding window with no new entries after the last registered origin.",
+  "data": "Dated official NSE EQ OHLCV with exact ISIN/symbol and unchanged previous close. Estimated delivery fees and model slippage, no dated broker fills or complete historical settlement calendar. Aggregated unknown-sector and unknown-cluster exposure caps. Assumed group cash caps act conservatively. No actual orders or immutable ledgers read.",
+  "reporting": "Shared cash, unsettled sale money, gross and net hypothetical P&L, fees, peak-to-trough drawdown, rejected and unpriced states. H60 has at most two nonoverlapping rebalance origins. Cross-strategy periods and execution assumptions matter more than the best point result. No tuning, model selection or promotion."
+}

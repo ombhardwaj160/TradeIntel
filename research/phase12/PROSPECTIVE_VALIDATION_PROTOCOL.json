@@ -1,0 +1,26 @@
+{
+  "id": "tradeintel-phase12-v2-factor-blend-80-session-draft-v1",
+  "status": "DRAFT_BLOCKED",
+  "approval": null,
+  "sessions": [],
+  "required_sessions": 80,
+  "minimum_eligible_dates": 60,
+  "minimum_paired_stocks_per_date": 20,
+  "minimum_coverage": 0.8,
+  "bands_ist": {"prediction_cutoff": "09:00", "maturity_next_calendar_day": "08:00"},
+  "remaining_evidence": ["Official complete future cash calendar covering exactly 80 scored sessions from the future start",
+    "Verified dated instrument universe, symbol/ISIN lineage, and corporate actions",
+    "True source clock and immutable receipts before cutoff", "Separate explicit approval of exact frozen SHA-256"],
+  "frozen_artifact_sha256": {
+    "v2_ranker": "617686e213db3d71091fae40f0fa43ddf40f13551a523eaa9e3a5ddb19033502",
+    "v2_transform": "cd94eb9c262523ba30c64a5d934af12a2b8560c5d8ca95938c6a1a3c862b7381"
+  },
+  "candidates": ["Frozen V2 Ranker", "Fixed Phase 11 low volatility plus liquidity", "Equal paired within-date rank-percentile blend"],
+  "baseline": "Evaluate the blend against each frozen component separately on the same pre-cutoff instrument keys. Use the Phase 11 baseline formula, not current memberships or imputed scores.",
+  "target": "Next regular session official open-to-close return on independently verified as-traded prices. Measure executable outcomes separately.",
+  "missingness": "Keep all 80 planned dates on the fixed clock. Exclude invalid pairs, keep reasons, publish paired coverage and reject if any minimum is not met. Do not extend the period after observing outcomes.",
+  "statistical_plan": "Mean date-equal Spearman IC, paired deltas to both components, 5- and 10-session moving blocks. Use Bonferroni two-sided 0.025 per two primary pairwise comparisons and require positive lower bounds and positive absolute spread. Secondary hit rates descriptive.",
+  "guard": "prospective_compare.verify_plan requires exact sealed approval and hash-matching calendar, universe, lineage, model, transform and code. Freeze before any research prediction. No scheduled execution or production route.",
+  "preserves_existing_80_session_contracts": true,
+  "published_predictions": 0
+}

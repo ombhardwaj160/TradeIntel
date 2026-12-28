@@ -1,0 +1,500 @@
+{
+  "NSE:RELIANCE": {
+    "M1_Ridge": {
+      "cv": {
+        "total_trades": 13,
+        "win_rate_pct": 46.15,
+        "mean_net_return_pct": -0.2258,
+        "total_net_pnl": -73.39,
+        "profit_factor": 0.76,
+        "sharpe_ratio": -0.97,
+        "max_drawdown_pct": 1.47,
+        "abstention_rate_pct": 96.92
+      },
+      "holdout": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "n_cv_trades": 13,
+      "n_holdout_trades": 0
+    },
+    "M2_SMACross": {
+      "cv": {
+        "total_trades": 103,
+        "win_rate_pct": 46.6,
+        "mean_net_return_pct": -0.3863,
+        "total_net_pnl": -994.6,
+        "profit_factor": 0.62,
+        "sharpe_ratio": -1.69,
+        "max_drawdown_pct": 11.47,
+        "abstention_rate_pct": 69.56
+      },
+      "holdout": {
+        "total_trades": 39,
+        "win_rate_pct": 46.15,
+        "mean_net_return_pct": -0.3794,
+        "total_net_pnl": -369.95,
+        "profit_factor": 0.59,
+        "sharpe_ratio": -1.77,
+        "max_drawdown_pct": 4.34,
+        "abstention_rate_pct": 67.59
+      },
+      "n_cv_trades": 103,
+      "n_holdout_trades": 39
+    },
+    "M4_VolGated": {
+      "cv": {
+        "total_trades": 2,
+        "win_rate_pct": 50.0,
+        "mean_net_return_pct": -0.7884,
+        "total_net_pnl": -39.42,
+        "profit_factor": 0.19,
+        "sharpe_ratio": -4.88,
+        "max_drawdown_pct": 0.49,
+        "abstention_rate_pct": 99.23
+      },
+      "holdout": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "n_cv_trades": 2,
+      "n_holdout_trades": 0
+    },
+    "M7_RegimeHybrid": {
+      "cv": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "holdout": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "n_cv_trades": 0,
+      "n_holdout_trades": 0
+    },
+    "M7_Sensitivity": {
+      "0.02%": {
+        "cv": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      },
+      "0.05%": {
+        "cv": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      },
+      "0.10%": {
+        "cv": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      }
+    }
+  },
+  "NSE:TCS": {
+    "M1_Ridge": {
+      "cv": {
+        "total_trades": 164,
+        "win_rate_pct": 43.9,
+        "mean_net_return_pct": -0.4091,
+        "total_net_pnl": -1677.49,
+        "profit_factor": 0.61,
+        "sharpe_ratio": -1.76,
+        "max_drawdown_pct": 18.1,
+        "abstention_rate_pct": 56.04
+      },
+      "holdout": {
+        "total_trades": 114,
+        "win_rate_pct": 37.72,
+        "mean_net_return_pct": -0.6298,
+        "total_net_pnl": -1795.02,
+        "profit_factor": 0.48,
+        "sharpe_ratio": -2.71,
+        "max_drawdown_pct": 19.42,
+        "abstention_rate_pct": 40.51
+      },
+      "n_cv_trades": 164,
+      "n_holdout_trades": 114
+    },
+    "M2_SMACross": {
+      "cv": {
+        "total_trades": 111,
+        "win_rate_pct": 36.94,
+        "mean_net_return_pct": -0.5788,
+        "total_net_pnl": -1606.08,
+        "profit_factor": 0.48,
+        "sharpe_ratio": -2.59,
+        "max_drawdown_pct": 17.2,
+        "abstention_rate_pct": 68.79
+      },
+      "holdout": {
+        "total_trades": 24,
+        "win_rate_pct": 25.0,
+        "mean_net_return_pct": -0.9406,
+        "total_net_pnl": -564.34,
+        "profit_factor": 0.29,
+        "sharpe_ratio": -4.58,
+        "max_drawdown_pct": 5.92,
+        "abstention_rate_pct": 85.06
+      },
+      "n_cv_trades": 111,
+      "n_holdout_trades": 24
+    },
+    "M4_VolGated": {
+      "cv": {
+        "total_trades": 1,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": -1.9529,
+        "total_net_pnl": -48.82,
+        "profit_factor": 0.0,
+        "sharpe_ratio": -1408270231.95,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 99.78
+      },
+      "holdout": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "n_cv_trades": 1,
+      "n_holdout_trades": 0
+    },
+    "M7_RegimeHybrid": {
+      "cv": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "holdout": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "n_cv_trades": 0,
+      "n_holdout_trades": 0
+    },
+    "M7_Sensitivity": {
+      "0.02%": {
+        "cv": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      },
+      "0.05%": {
+        "cv": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      },
+      "0.10%": {
+        "cv": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      }
+    }
+  },
+  "NSE:INFY": {
+    "M1_Ridge": {
+      "cv": {
+        "total_trades": 127,
+        "win_rate_pct": 48.82,
+        "mean_net_return_pct": -0.2307,
+        "total_net_pnl": -732.36,
+        "profit_factor": 0.76,
+        "sharpe_ratio": -0.98,
+        "max_drawdown_pct": 9.19,
+        "abstention_rate_pct": 68.24
+      },
+      "holdout": {
+        "total_trades": 113,
+        "win_rate_pct": 38.94,
+        "mean_net_return_pct": -0.6116,
+        "total_net_pnl": -1727.65,
+        "profit_factor": 0.49,
+        "sharpe_ratio": -2.62,
+        "max_drawdown_pct": 17.6,
+        "abstention_rate_pct": 48.86
+      },
+      "n_cv_trades": 127,
+      "n_holdout_trades": 113
+    },
+    "M2_SMACross": {
+      "cv": {
+        "total_trades": 144,
+        "win_rate_pct": 43.75,
+        "mean_net_return_pct": -0.4032,
+        "total_net_pnl": -1451.48,
+        "profit_factor": 0.61,
+        "sharpe_ratio": -1.73,
+        "max_drawdown_pct": 15.69,
+        "abstention_rate_pct": 61.54
+      },
+      "holdout": {
+        "total_trades": 36,
+        "win_rate_pct": 33.33,
+        "mean_net_return_pct": -0.8117,
+        "total_net_pnl": -730.51,
+        "profit_factor": 0.35,
+        "sharpe_ratio": -3.74,
+        "max_drawdown_pct": 7.66,
+        "abstention_rate_pct": 75.95
+      },
+      "n_cv_trades": 144,
+      "n_holdout_trades": 36
+    },
+    "M4_VolGated": {
+      "cv": {
+        "total_trades": 59,
+        "win_rate_pct": 35.59,
+        "mean_net_return_pct": -0.6609,
+        "total_net_pnl": -974.86,
+        "profit_factor": 0.45,
+        "sharpe_ratio": -2.92,
+        "max_drawdown_pct": 10.43,
+        "abstention_rate_pct": 85.6
+      },
+      "holdout": {
+        "total_trades": 2,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": -1.9529,
+        "total_net_pnl": -97.65,
+        "profit_factor": 0.0,
+        "sharpe_ratio": -1408270059.25,
+        "max_drawdown_pct": 0.49,
+        "abstention_rate_pct": 98.48
+      },
+      "n_cv_trades": 59,
+      "n_holdout_trades": 2
+    },
+    "M7_RegimeHybrid": {
+      "cv": {
+        "total_trades": 2,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": -1.9529,
+        "total_net_pnl": -97.65,
+        "profit_factor": 0.0,
+        "sharpe_ratio": -1408270152.23,
+        "max_drawdown_pct": 0.49,
+        "abstention_rate_pct": 99.78
+      },
+      "holdout": {
+        "total_trades": 0,
+        "win_rate_pct": 0.0,
+        "mean_net_return_pct": 0.0,
+        "total_net_pnl": 0.0,
+        "profit_factor": 0.0,
+        "sharpe_ratio": 0.0,
+        "max_drawdown_pct": 0.0,
+        "abstention_rate_pct": 100.0
+      },
+      "n_cv_trades": 2,
+      "n_holdout_trades": 0
+    },
+    "M7_Sensitivity": {
+      "0.02%": {
+        "cv": {
+          "total_trades": 2,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": -1.8934,
+          "total_net_pnl": -94.67,
+          "profit_factor": 0.0,
+          "sharpe_ratio": -1365328055.63,
+          "max_drawdown_pct": 0.48,
+          "abstention_rate_pct": 99.78
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      },
+      "0.05%": {
+        "cv": {
+          "total_trades": 2,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": -1.9529,
+          "total_net_pnl": -97.65,
+          "profit_factor": 0.0,
+          "sharpe_ratio": -1408270152.23,
+          "max_drawdown_pct": 0.49,
+          "abstention_rate_pct": 99.78
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      },
+      "0.10%": {
+        "cv": {
+          "total_trades": 2,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": -2.0522,
+          "total_net_pnl": -102.61,
+          "profit_factor": 0.0,
+          "sharpe_ratio": -1479840320.86,
+          "max_drawdown_pct": 0.52,
+          "abstention_rate_pct": 99.78
+        },
+        "holdout": {
+          "total_trades": 0,
+          "win_rate_pct": 0.0,
+          "mean_net_return_pct": 0.0,
+          "total_net_pnl": 0.0,
+          "profit_factor": 0.0,
+          "sharpe_ratio": 0.0,
+          "max_drawdown_pct": 0.0,
+          "abstention_rate_pct": 100.0
+        }
+      }
+    }
+  }
+}

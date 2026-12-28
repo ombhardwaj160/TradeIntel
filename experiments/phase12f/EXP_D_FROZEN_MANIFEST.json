@@ -1,0 +1,81 @@
+{
+  "strategy_name": "ExpD_RegimeGated_ExpB",
+  "strategy_version": "1.0.0-FROZEN",
+  "freeze_timestamp": "2026-10-31T21:28:00+05:30",
+  "data_cutoff_timestamp": "2026-10-31T23:59:59+05:30",
+  "base_strategy": "ExpB_MomentumConfirmation",
+  "regime_wrapper": "StrategyD_RegimeFiltered",
+  "source_file_hashes": {
+    "strategies_py": {
+      "path": "experiments/phase12e/strategies.py",
+      "sha256": "671da091bbe5383acd3f757dcc029e896e4fbe9a34f1fb82b0a2866cb33db530"
+    },
+    "costs_py": {
+      "path": "src/risk/costs.py",
+      "sha256": "b09251622646e6075fa39f94184c651c89133d3f00fb472b7e29544b3b890368"
+    },
+    "market_regime_py": {
+      "path": "src/analysis/market_regime.py",
+      "sha256": "c7d2b5d5d83751b22e03ccebf3aa27325036b284f9bcfc17637e35eaaf82856c"
+    },
+    "opportunity_risk_py": {
+      "path": "src/analysis/opportunity_risk.py",
+      "sha256": "439ad534ad3520af224d2f8ca162e8dc2c347f71552e8d9c5188f5206dab31ce"
+    },
+    "indicators_py": {
+      "path": "src/analysis/indicators.py",
+      "sha256": "895fffd95b0f5a25f2445537da25eb0fccdb939b9cde34c4975ddeab2f76062c"
+    }
+  },
+  "parameters": {
+    "horizon_bars": 5,
+    "regime_gate": [
+      "BULLISH",
+      "STRONG_BULLISH"
+    ],
+    "trend_alignment": "Price > SMA(20) and SMA(20) > SMA(50)",
+    "rsi_bounds": {
+      "min": 52.0,
+      "max": 72.0,
+      "period": 14
+    },
+    "volume_confirmation": {
+      "min_vol_ratio_20d": 1.15
+    },
+    "volatility_gate": {
+      "min_atr_pct": 0.8,
+      "max_atr_pct": 3.8,
+      "period": 14
+    },
+    "stop_loss_mult_atr": 1.5,
+    "target_mult_atr": 2.25,
+    "reward_to_risk_ratio": 1.5,
+    "adverse_execution": true
+  },
+  "position_sizing_rules": {
+    "initial_virtual_capital": 100000.0,
+    "max_position_pct": 15.0,
+    "max_risk_pct_per_trade": 2.0,
+    "max_concurrent_positions": 5,
+    "allow_duplicate_positions": false
+  },
+  "transaction_cost_rules": {
+    "brokerage_delivery": 0.0,
+    "stt_delivery_buy_pct": 0.1,
+    "stt_delivery_sell_pct": 0.1,
+    "exchange_charge_pct": 0.00297,
+    "sebi_charge_pct": 0.0001,
+    "gst_pct": 18.0,
+    "stamp_duty_delivery_pct": 0.015,
+    "dp_charge_per_sell_inr": 15.93,
+    "slippage_per_side_pct": 0.05
+  },
+  "data_requirements": {
+    "mode": "EOD_SWING_TRADING",
+    "exchange": "NSE",
+    "asset_class": "EQUITY",
+    "synthetic_data_ban": true,
+    "minimum_trailing_bars": 55
+  },
+  "configuration_hash": "2fa05f19c19fee81482443cb9d960ecc6ffe67dee15fe55a71c5b4ac76f3356c"
+}

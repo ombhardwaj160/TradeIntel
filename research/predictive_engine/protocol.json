@@ -1,0 +1,52 @@
+{
+  "id": "tradeintel-predictive-engine-20261208-exploratory",
+  "evidence": "Exposed retrospective historical dates. No independent prospective confirmation.",
+  "policy_reason": "All labels must end before 2023-02-28, the earlier existing quarantine boundary. Neither historical Phase 11 final outcomes nor December outcomes enter.",
+  "target": "Strictly positive next regular NSE open-to-close return. Same-session price-bar economics as a separate scenario. Close-to-close measured separately.",
+  "cutoff": "Before 09:00 IST on the following regular session. Only the prior completed exchange session and earlier stock bars may enter features; historical publication times remain unverified.",
+  "windows": {
+    "train": ["2020-03-01", "2022-01-03"],
+    "oof": [["2021-07-01", "2021-09-01"], ["2021-09-01", "2021-11-01"], ["2021-11-01", "2022-01-03"]],
+    "calibration": ["2022-01-03", "2022-04-01"],
+    "selection": ["2022-04-01", "2022-07-01"],
+    "final_exploratory": ["2022-10-01", "2023-02-28"]
+  },
+  "exposure": {
+    "through_2021": "Older model development and diagnostic cohorts; re-used only for this distinct H1 target.",
+    "2022": "Legacy XGBoost threshold development and prior V2 exploratory cohorts. Aug–Oct Phase 10 pilot includes already inspected dates; July–September unneeded for selection.",
+    "2023_01_23_to_2023_02_27": "Phase 11 early training/screen period reused only for descriptive final scoring.",
+    "excluded": "Phase 11 V3 final and later Phase 12–15 research windows, both existing policy quarantine windows, all protected forward outcomes."
+  },
+  "embargo_sessions": 2,
+  "seed": 47,
+  "max_fit_attempts": 32,
+  "fit_allocation": {
+    "date_only_prevalence_ridge": 1,
+    "stock_logistic": 1,
+    "residual_direction_logistic": 1,
+    "price_volume_logistic_control": 1,
+    "independent_return_ridge": 1,
+    "downside_shallow_quantile_tree": 1,
+    "chronological_oof_stock_logistic": 3,
+    "mistake_weighted_stock_logistic": 1,
+    "chronological_platt": 1,
+    "scenario_net_ridge_and_profit_logistic_if_supported": 2
+  },
+  "estimators": {
+    "logistic": {"C": 0.05, "solver": "lbfgs", "max_iter": 150, "tol": 0.0001},
+    "ridge": {"alpha": 30.0, "solver": "cholesky"},
+    "market_ridge": {"alpha": 15.0, "solver": "cholesky"},
+    "downside": {"loss": "quantile", "quantile": 0.10, "max_iter": 60, "max_leaf_nodes": 7, "min_samples_leaf": 200, "l2_regularization": 4.0, "early_stopping": false, "random_state": 47},
+    "calibration": {"C": 10.0, "solver": "lbfgs", "max_iter": 150}
+  },
+  "weights": "Each date has equal total weight. Mistake model uses chronological OOF absolute probability error grouped by origin relative volume above 1.25 and prior volatility above 3%; four cells smoothed with 40 date-equivalent observations and capped to [0.8, 1.25]. OOF preprocessing only sees earlier data.",
+  "selection": "Default raw fixed combination. Choose calibrated if date-equal Brier improves by at least 0.0001 in selection, then accept weighted stock only if it also improves selected Brier by at least 0.0001 and beats unweighted stock by the same margin. Frozen control comparison is mandatory; no final-period retries for performance.",
+  "fraction": [0.03, 0.05, 0.10, 0.20, 0.50, 1.0],
+  "ids": ["session", "exchange", "isin", "symbol", "series"],
+  "uncertainty": "Date paired moving blocks 5, 10, 20 slots. Four predeclared gate endpoints at alpha .05/4: 10% selective accuracy vs each of three fixed matched controls and full ranking IC vs low-volatility-liquidity. Report both one-sided adjusted lower and unadjusted two-sided endpoints. Keep no-signal calendar slots and require at least 4 disjoint blocks for a reported interval.",
+  "challenger_gate": "Require at least 80 final dates, resolved selection coverage >= 8%, >= 30 selected dates on each side, date-equal accuracy gain >=2 percentage points against all three controls and positive adjusted lower bounds at all block lengths. Require IC gain >=0.01 against low-volatility-liquidity and positive adjusted lower bounds. Compare with any stronger compatible frozen ranking baselines on overlapping dates. Qualification also requires fresh independent data and an existing rollback target.",
+  "paper": {"capital": 1000, "allocation": 200, "all_in_risk": 10, "top_k": 3, "leverage": false, "cost_reviewed": "2026-12-08", "cost_source": "https://groww.in/pricing", "adverse_extra_bps_per_leg": 15, "minimum_price": 1, "economic_target": "One-share net if baseline standalone order passes origin sizing, opening gap and bar validity. Stop-first; historical broker effective vintages unverified. Train the optional models only with 50 scenario dates and 100 examples per class. Net is conditional on scenario support, without an executable profitability claim."},
+  "max_runtime_seconds": 5400,
+  "job_commit_bytes": 4294967296,
+  "threads": 2
+}

@@ -1,0 +1,60 @@
+{
+  "study": "opportunity-engine-20261209-v1",
+  "cutoff": "2023-02-28",
+  "clock": "From completed regular origin bars, before the next regular session open. Historical observation clocks are unverified.",
+  "windows": {
+    "oof_fit": ["2020-03-01", "2021-07-01"],
+    "oof_score": ["2021-07-01", "2022-01-03"],
+    "train": ["2020-03-01", "2022-01-03"],
+    "calibration": ["2022-01-03", "2022-04-01"],
+    "selection": ["2022-04-01", "2022-07-01"],
+    "exploratory_final": ["2022-10-01", "2023-02-28"]
+  },
+  "embargo_regular_sessions": 10,
+  "purge": "Admit a date only when the maximum registered holding window ends before the embargo. All stocks and policies from a date stay in that partition.",
+  "exposure": "Earlier retrospective tranches and inspected 2022–February 2023 windows. Both protected cutoffs and all protected December labels stay excluded. No prospective activation.",
+  "policies": [
+    {"id":"h3_2_1","kind":"fixed","horizon":3,"target":0.02,"stop":0.01},
+    {"id":"h5_3_2","kind":"fixed","horizon":5,"target":0.03,"stop":0.02},
+    {"id":"h10_5_3","kind":"fixed","horizon":10,"target":0.05,"stop":0.03},
+    {"id":"h10_8_3","kind":"fixed","horizon":10,"target":0.08,"stop":0.03},
+    {"id":"h5_atr","kind":"atr","horizon":5},
+    {"id":"h5_structure","kind":"structural","horizon":5}
+  ],
+  "market_assumptions": {
+    "gap": "min(3.5%,1.5*max(origin sigma,0.2%))",
+    "limit_px": "Plan maximum open at origin close times one plus permitted gap. Use a lower or upper bound only as an admission check.",
+    "tick": 0.05,
+    "tick_basis": "Conservative research scenario when dated security schedules are unavailable",
+    "special": "No special-session entries. Censor a still-open label crossing a special. Replay rejects pre-known holding windows crossing special sessions.",
+    "ordering": "Opening stop/target triggers take precedence. Otherwise label dual touch ambiguous with stop-first and target-first bounds. Sell limit gap fills at the target in simulation.",
+    "sector": "Unavailable",
+    "fee_reference": "https://groww.in/pricing",
+    "fee_evidence_date": "2026-12-09",
+    "fee_basis": "Current dated Groww-style resident cash-equity schedule applied as an exploratory scenario. Overnight intention uses delivery charges, including DP on sell. Historical contract notes, tariff vintages and rounding absent.",
+    "capital": 1000,
+    "max_allocation": 200,
+    "max_risk": 10,
+    "stress_bps_per_leg": 15,
+    "settlement_regular_sessions": 2
+  },
+  "seed": 47,
+  "fit_budget": 32,
+  "allocation": {"multinomial_logistic":1,"lightgbm":1,"temperature":2,"oof":1,"independent_net":1,"independent_terminal_and_excursion":3},
+  "training_variants_cap": 100000,
+  "sample_stock_origins_per_date": 40,
+  "feature_policy": "Strict origin columns only. Use fixed setup tags. No frozen H1 forecasts as signals for the new multiday target. No dated sectors.",
+  "fit_options": {
+    "logistic":{"C":0.3,"max_iter":240,"tol":0.0004},
+    "tree":{"n_estimators":90,"max_depth":3,"num_leaves":7,"learning_rate":0.065,"min_child_samples":100,"reg_lambda":4.0,"n_jobs":2,"verbosity":-1,"random_state":47},
+    "ridge":{"alpha":25.0}, "oof":"One early-date logistic to measure cross-window failure. No extra OOF candidate absent development evidence."
+  },
+  "development_rule": "Choose lowest date-equal multiclass log loss across raw and calibrated logistic/tree variants. Choose policy by the highest date-equal 10% target-first precision gain versus the simple same-policy price/volume selector, with at least 35 eligible scored dates and 75% resolution. Exact ties use registered order.",
+  "coverage": [0.03,0.05,0.1,0.2,0.5,1],
+  "missing_outcomes": "Cancellations and unavailable/ambiguous paths keep issued coverage. Resolved precision excludes those rows. Conservative target-hit bound treats them as non-hits. Ambiguous optimistic bound counts only dual-touch paths as hits.",
+  "qualification": {"coverage_min":0.08,"resolved_min":0.75,"min_dates":60,"target_precision_min":0.8,"gain_min":0.02,"independent_confirmation":true,"primary":"10% coverage. Positive paired precision and net lower bounds and at least one net-positive after-cost simulated trade cohort. Both the fixed price/volume and ATR comparators on matched origins."},
+  "uncertainty": "Trading-date paired moving block lengths 5, 10, 20. Four primary endpoints use one-sided alpha .05/4 and blocks shorter than the chosen holding horizon are descriptive.",
+  "runtime_seconds": 5400,
+  "job_commit_bytes": 4294967296,
+  "threads": 2
+}

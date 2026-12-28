@@ -1,0 +1,29 @@
+{
+  "status": "fixed_before_scoring",
+  "historical_only": true,
+  "archives": ["2020", "2021"],
+  "development": ["2020-06-08", "2020-07-24"],
+  "replication": ["2021-08-09", "2021-09-17"],
+  "delivery_source_windows": [["2020-06-01", "2020-07-24"], ["2021-08-02", "2021-09-17"]],
+  "delivery_probes": ["2020-06-01", "2020-06-22", "2020-07-20", "2021-08-02", "2021-08-23", "2021-09-13"],
+  "screen": "Promising only if half equal percentile blend minus matched low-volatility/quality baseline has at least +0.01 mean date IC, positive in both eras, positive 95% lower moving-block bound in both eras, at least 20 observed origins and 80% paired stock-date coverage per era. H1 is primary; longer horizons are descriptive, not fitted and not selection gates.",
+  "horizons": [1, 3, 5, 10, 20],
+  "factors": {
+    "distance_ma30": "Close over trailing 30-close mean minus one, higher ranked first.",
+    "momentum_risk": "20-session momentum divided by last 20 daily sample return SD floored at 0.2%, higher first.",
+    "compression": "Negative 5-day to 20-day sample SD ratio.",
+    "breakout": "Close over max of prior 20 highs minus one.",
+    "failed_breakout": "Negative of today's high penetration above previous 20 highs if today's close is below the old level, otherwise zero.",
+    "close_strength": "(Close minus low) over (high minus low), undefined at zero range.",
+    "negative_gap_sensitivity": "Negative absolute historical daily gap/intraday return correlation over trailing 30 sessions.",
+    "trend_persistence": "Trailing 30 fraction of positive close returns.",
+    "negative_volume_sensitivity": "Negative absolute 20-day volume-growth/close-return correlation.",
+    "delivery_level": "Session matched delivery share.",
+    "delivery_rise": "Latest delivery share minus mean of prior five completed sessions.",
+    "delivery_divergence": "Delivery rise multiplied by negative latest close return, a price/volume proxy.",
+    "price_behavior_fixed": "Equal percentiles of momentum_risk, compression, failed_breakout, close_strength, negative_gap_sensitivity. Require every component."
+  },
+  "ranking": "Retain origin rank before labels, stable ties by archived instrument keys, no missing-label substitution at top or bottom. Paired IC uses common observed matched rows. Research score is the equal blend of standalone factor percentile and existing phase-11 lowvol+liquidity.",
+  "execution": "Official next regular open to Hth regular close is a gross label. Use only valid continuous same identity. Include no dividends. Intrabar highs and lows do not establish executable fill ordering. Compare prior Phase 11 shared-cash and no-trade scenarios; no renewed portfolio selection on exposed results.",
+  "holdout": "Keep Phase 11 2023/24 and V3 evaluation outside this study. 2020 and 2021 had been archived; no claim they were historically untouched. Protected 2026 outcomes excluded."
+}

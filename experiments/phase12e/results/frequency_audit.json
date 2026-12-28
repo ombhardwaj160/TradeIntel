@@ -1,0 +1,78 @@
+[
+  {
+    "Variant": "Variant A: Existing Baseline (Score >= 50)",
+    "Trades": 6734,
+    "WinRate%": 45.92,
+    "AvgGross%": 0.15,
+    "AvgNet%": -0.28,
+    "TotalCost": 418601.0,
+    "PF": 1.12,
+    "MaxDD%": 300.12,
+    "MissedWinners": 1486
+  },
+  {
+    "Variant": "Variant B: Strict High-Confidence (Score >= 60, Prob >= 0.54)",
+    "Trades": 2776,
+    "WinRate%": 43.01,
+    "AvgGross%": 0.03,
+    "AvgNet%": -0.4,
+    "TotalCost": 172399.0,
+    "PF": 1.03,
+    "MaxDD%": 166.67,
+    "MissedWinners": 3384
+  },
+  {
+    "Variant": "Variant C: Minimum Risk/Reward (R/R >= 1.8)",
+    "Trades": 3333,
+    "WinRate%": 46.29,
+    "AvgGross%": 0.31,
+    "AvgNet%": -0.13,
+    "TotalCost": 207306.0,
+    "PF": 1.25,
+    "MaxDD%": 73.77,
+    "MissedWinners": 3035
+  },
+  {
+    "Variant": "Variant D: Relative-Strength Confirmation (RS Spread >= +2.0%)",
+    "Trades": 3646,
+    "WinRate%": 41.39,
+    "AvgGross%": -0.31,
+    "AvgNet%": -0.74,
+    "TotalCost": 226493.0,
+    "PF": 0.81,
+    "MaxDD%": 393.61,
+    "MissedWinners": 3069
+  },
+  {
+    "Variant": "Variant E: Sector Confirmation (Sector Spread >= +1.5%)",
+    "Trades": 0,
+    "WinRate%": 0,
+    "AvgGross%": 0,
+    "AvgNet%": 0,
+    "TotalCost": 0,
+    "PF": 0,
+    "MissedOpp": 0
+  },
+  {
+    "Variant": "Variant F: Market Regime Gated (Bullish / Strong Bullish Only)",
+    "Trades": 5240,
+    "WinRate%": 53.32,
+    "AvgGross%": 0.89,
+    "AvgNet%": 0.46,
+    "TotalCost": 327215.0,
+    "PF": 2.06,
+    "MaxDD%": 26.44,
+    "MissedWinners": 1784
+  },
+  {
+    "Variant": "Variant G: Combined Selective Filter (B + C + D + F)",
+    "Trades": 767,
+    "WinRate%": 47.07,
+    "AvgGross%": 0.43,
+    "AvgNet%": -0.0,
+    "TotalCost": 47824.0,
+    "PF": 1.42,
+    "MaxDD%": 21.7,
+    "MissedWinners": 4217
+  }
+]

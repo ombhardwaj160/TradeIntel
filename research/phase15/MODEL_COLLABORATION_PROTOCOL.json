@@ -1,0 +1,30 @@
+{
+  "id": "tradeintel-phase15-collaboration-zero-fit-v1",
+  "registered_before_scoring": true,
+  "authorization": "Historical inference and fixed comparisons only. No fitting, calibration, searches, downloads or live activation.",
+  "cohort": "Sealed Phase 11 V3 evaluation dates only; same verified NSE EQ exchange/ISIN/symbol/series, next regular open-to-close H1 label. Keep eligible price-valid rows with >=100 matched stocks per date. Exposed retrospective, zero strict contemporaneous vintages, no December funds or outcomes.",
+  "groups": {
+    "ranking": ["v2_ranker","v3_pairwise","v3_listwise","v3_pairwise_ablation"],
+    "return": ["v2_ridge","v2_lightgbm","v2_xgboost","v3_ridge","v3_lgbm"],
+    "probability": ["v2_logistic_control","v3_logistic"],
+    "downside": ["v3_downside10"]
+  },
+  "benchmarks": {
+    "ranking": ["v2_ranker","signal_low_vol_liquidity","signal_ranker_factor"],
+    "return": ["v2_ridge","zero_return"],
+    "probability": ["always_up","always_not_up","train_prevalence"]
+  },
+  "methods": {
+    "equal_weight": "Arithmetic average only for commensurate point returns or same-target probabilities. Raw ranker outputs lack a shared scale and are excluded.",
+    "rank_percentile": "Average within-origin average-tie rank percentiles. Ranking group only.",
+    "reliability": "At most 60 independently matured prior origins with exchange-referrable confirmation, immutable receipts and observed_at <= origin cutoff; require >=20 matched origins. Weight inversely by mean target-appropriate loss with a .000001 floor; mix half equal and half inverse loss. Equal fallback when genuine reliable vintages are unavailable. Ranking weights apply to percentiles.",
+    "diversity": "Same-origin, cross-stock Spearman score correlations only. Mix half equal with half normalized inverse of (1 + mean absolute off-diagonal score correlation). No use of errors or outcomes for weighting. Two members necessarily have identical weights; at fewer than 100 paired stocks use equal weights.",
+    "selective": "Retain equal/rank ensemble only when every member agrees on the side of its threshold and score range is <=.25 rank percentile, .01 return or .15 probability. Thresholds .5, zero and .5 respectively. Compare on retained identical rows and report the full cohort."
+  },
+  "critic": "Exact identity and target contract, no duplicate keys, require all requested members, exact receipt origin and no point-in-time future data, stale stamps abstain, invalid probabilities reject, exact 0 and 1 model outputs flagged, unknown calibration/history abstain for operational predictions. OOD is unknown without existing per-row proof. All historical outputs explicitly diagnostic.",
+  "statistics": "Date-equal score, archived trend and volatility buckets, fixed early/late half. Five and ten slot moving block paired intervals. Diagnostic nominal 95% plus Bonferroni within the preregistered 5 methods by 3 baseline family. IC, top20, spread and churn for ranking; MAE for return; balanced accuracy, accuracy, AUC, PR-AUC, Brier and ten fixed-bin ECE for probabilities; pinball and below rate for downside. Error correlation uses percentile rank error, raw signed return error or predicted probability minus binary label.",
+  "qualification": "Use all eligible legacy slots for diagnostic sample. No mathematical improvement in this exposed sample can qualify. Future controlled adaptation requires 120 eligible independent matured origins, 3000 outcomes, 20-origin cooldown, <=3 unhelpful trials, a separate challenger evaluation and immutable receipts. Untouched split and independent out-of-sample base predictions required for stacking; no new sealed fitting protocol without evidence.",
+  "economic": "Retrospective native replay only. Compare one top-ranked opportunity per date from each fixed ranking method and ranking benchmark, plus no trade. No retrospective strategy selection. Prior stop, existing bar, fee, whole-share and prior sizing rules, 1000 INR capital, 200 allocation, 10 risk, cash only.",
+  "execution_deadline_ist": "2026-12-06T20:32:20+05:30",
+  "limits": {"cpu_threads":2,"job_commit_bytes":4294967296,"fits":0,"downloads":0}
+}
