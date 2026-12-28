@@ -1,0 +1,24 @@
+name: Security
+
+on:
+  push:
+    branches: [main, "release/**"]
+  pull_request:
+    branches: [main]
+
+jobs:
+  security-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install security tools
+        run: pip install bandit>=1.7 pip-audit>=2.7
+      - name: Run Bandit static security scan
+        run: bandit -r src scripts -c pyproject.toml -ll
+      - name: Check for live trading / credential patterns
+        run: |
+          ! grep -rnE "kiteconnect|smartapi|breeze_connect|fyers_apiv3|upstox_client" src/

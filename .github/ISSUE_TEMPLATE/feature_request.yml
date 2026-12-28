@@ -1,0 +1,29 @@
+name: Feature Request
+description: Propose a research capability, metric, data adapter, or documentation improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        TradeIntel is strictly paper-only and research-focused. Proposals introducing live order execution or broker credentials are out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What quantitative research, calibration, or engineering problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Approach
+      description: Describe the interface, statistical assumptions, and validation plan.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+    validations:
+      required: false

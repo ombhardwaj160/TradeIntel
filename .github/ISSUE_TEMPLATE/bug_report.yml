@@ -1,0 +1,37 @@
+name: Bug Report
+description: Report a reproducible bug, statistical defect, or calculation mismatch in TradeIntel.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue! Please do **not** attach private trading logs, `.sqlite3` files, or API credentials.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Clear summary of the bug or unexpected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Minimal commands, inputs, or unit test snippet to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version, and installed dependency versions.
+      placeholder: "Windows 11 / Ubuntu 24.04, Python 3.12"
+    validations:
+      required: true
