@@ -41,12 +41,16 @@ pip install -r requirements-dev.txt
 # Run full test suite (offline & deterministic)
 pytest -c pyproject.toml tests -q
 
-# Run research engine contract & replay tests
+# Run research engine contract & replay tests (Linux/macOS):
 PYTHONPATH=".:research/opportunity_engine:research/predictive_engine" \
   pytest -q research/opportunity_engine/test_contracts.py \
             research/opportunity_engine/test_path_replay.py \
             research/predictive_engine/test_engine.py \
             research/prediction_recovery/test_matched.py
+
+# Windows PowerShell:
+# $env:PYTHONPATH = ".;research/opportunity_engine;research/predictive_engine"
+# pytest -q research/opportunity_engine/test_contracts.py research/opportunity_engine/test_path_replay.py research/predictive_engine/test_engine.py research/prediction_recovery/test_matched.py
 
 # Run reproducible benchmark
 python scripts/run_benchmark.py
