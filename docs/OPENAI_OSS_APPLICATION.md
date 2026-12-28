@@ -46,7 +46,7 @@ According to OpenAI's official **Codex for Open Source** programme documentation
 - Reproducible benchmark CLI (`scripts/run_benchmark.py`) and model inventory (`docs/MODEL_INVENTORY.md`).
 
 ### Missing / Required Before Applying
-- Public GitHub repository URL (`https://github.com/<your-username>/TradeIntel`) and `v1.0.0` tag live on GitHub.
+- Verify public GitHub repository URL (`https://github.com/ombhardwaj160/TradeIntel`) and `v1.0.0` release tag are live.
 - Your personal GitHub profile URL and ChatGPT account email.
 - (Recommended for stronger odds) Initial release traction, external issues/PRs, or PyPI package publication.
 
@@ -55,7 +55,7 @@ According to OpenAI's official **Codex for Open Source** programme documentation
 ## 5. Truthful Application Draft
 
 > **Project Name**: TradeIntel  
-> **Repository URL**: `https://github.com/<your-github-username>/TradeIntel`  
+> **Repository URL**: `https://github.com/ombhardwaj160/TradeIntel`  
 > **Role**: Creator & Core Maintainer  
 > **Licence**: Apache-2.0  
 >

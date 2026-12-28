@@ -4,7 +4,7 @@ message: "If you use TradeIntel in research or software, please cite it using th
 type: software
 authors:
   - name: "TradeIntel Contributors"
-repository-code: "https://github.com/<your-github-username>/TradeIntel"
+repository-code: "https://github.com/ombhardwaj160/TradeIntel"
 license: Apache-2.0
 version: "1.0.0"
 date-released: "2026-12-28"

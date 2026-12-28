@@ -66,7 +66,7 @@ For module-level details, see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and
 ## Quickstart & Installation
 
 ```bash
-git clone https://github.com/<your-github-username>/TradeIntel.git
+git clone https://github.com/ombhardwaj160/TradeIntel.git
 cd TradeIntel
 
 python -m venv .venv

@@ -73,9 +73,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/<your-github-username>/TradeIntel"
-Repository = "https://github.com/<your-github-username>/TradeIntel"
-Issues = "https://github.com/<your-github-username>/TradeIntel/issues"
+Homepage = "https://github.com/ombhardwaj160/TradeIntel"
+Repository = "https://github.com/ombhardwaj160/TradeIntel"
+Issues = "https://github.com/ombhardwaj160/TradeIntel/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]

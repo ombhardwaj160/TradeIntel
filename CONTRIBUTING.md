@@ -23,7 +23,7 @@ expansions, and documentation enhancements.
 ## Development Setup
 
 ```bash
-git clone https://github.com/<your-github-username>/TradeIntel.git
+git clone https://github.com/ombhardwaj160/TradeIntel.git
 cd TradeIntel
 python -m venv .venv
 # Linux/macOS:

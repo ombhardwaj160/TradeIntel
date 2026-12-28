@@ -31,7 +31,7 @@ This document tracks final release-gate readiness for publishing **TradeIntel** 
 ## 3. Exact Maintainer Next Steps for GitHub Publication
 
 1. **Authenticate GitHub CLI or Git Credential Manager** interactively in a terminal (`gh auth login` or `git push` credential prompt).
-2. **Replace Repository URL Placeholders**: Update `<your-github-username>` in `README.md`, `CONTRIBUTING.md`, `CITATION.cff`, `pyproject.toml`, `docs/INSTALLATION.md`, and `.github/ISSUE_TEMPLATE/config.yml` with your actual GitHub handle (optional commit before pushing, or sed/edit cleanly).
+2. **Repository URLs Configured**: All public metadata links (`README.md`, `CONTRIBUTING.md`, `CITATION.cff`, `pyproject.toml`, `docs/INSTALLATION.md`, and `.github/ISSUE_TEMPLATE/config.yml`) point to `https://github.com/ombhardwaj160/TradeIntel`.
 3. **Create and Push the Public Repository**:
    ```bash
    git branch -M release/open-source-v1 main

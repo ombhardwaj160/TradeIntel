@@ -60,8 +60,8 @@ If you want to qualify later:
 
 ## 5. Truthful Draft (For Future Use Once Thresholds Are Met)
 
-> **Applicant**: `<Your Name>` (`https://github.com/<your-github-username>`)  
-> **Project**: TradeIntel (`https://github.com/<your-github-username>/TradeIntel`)  
+> **Applicant**: `ombhardwaj160` (`https://github.com/ombhardwaj160`)  
+> **Project**: TradeIntel (`https://github.com/ombhardwaj160/TradeIntel`)  
 > **Summary**: Maintainer of TradeIntel, an Apache-2.0 quantitative research and probability calibration platform for Indian financial markets (NSE/BSE), enforcing purged walk-forward evaluation, conformal uncertainty bounds, and realistic statutory friction modeling.  
 > **Evidence**: `<Insert actual PyPI downloads, dependent repo count, or external merged PR links once achieved>`.
 

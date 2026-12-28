@@ -12,7 +12,7 @@
 ## 2. Clean Installation
 
 ```bash
-git clone https://github.com/<your-github-username>/TradeIntel.git
+git clone https://github.com/ombhardwaj160/TradeIntel.git
 cd TradeIntel
 
 # Create and activate a virtual environment
