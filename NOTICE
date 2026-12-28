@@ -1,0 +1,31 @@
+TradeIntel
+Copyright 2026 TradeIntel Contributors
+
+This software is licensed under the Apache License, Version 2.0.
+It is intended strictly for quantitative research, probabilistic forecasting
+evaluation, and educational paper-trading simulation. It is NOT financial
+advice and does NOT support live broker order execution.
+
+================================================================================
+THIRD-PARTY ATTRIBUTIONS & MODEL NOTICES
+================================================================================
+
+1. trader_skills_india (third_party/trader_skills_india/)
+   License: MIT License
+   Copyright (c) 2026 Jake Schincariol (day-trader-skill)
+   Copyright (c) 2026 trader-skills-india contributors
+   Source: https://github.com/ankurgoels/trader-skills-india
+
+2. Optional External Pretrained Model Weights (NOT bundled in this repository)
+   - amazon/chronos-bolt-tiny
+     License: Apache-2.0 (must be downloaded separately by the user if used)
+     Source: https://huggingface.co/amazon/chronos-bolt-tiny
+   - ProsusAI/finbert
+     License: CC-BY-NC-SA-4.0 (Noncommercial use ONLY; excluded from this
+     repository and never bundled or redistributed)
+     Source: https://huggingface.co/ProsusAI/finbert
+
+3. Market Data Sources
+   - Yahoo Finance (via yfinance) and public NSE/BSE exchange archives remain
+     subject to each provider's respective terms of use and rate limits.
+     TradeIntel does not redistribute historical exchange datasets.

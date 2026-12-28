@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "TradeIntel: Indian Market AI Forecasting and Quantitative Research Platform"
+message: "If you use TradeIntel in research or software, please cite it using the metadata below."
+type: software
+authors:
+  - name: "TradeIntel Contributors"
+repository-code: "https://github.com/<your-github-username>/TradeIntel"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-28"
+keywords:
+  - quantitative-finance
+  - indian-markets
+  - nse
+  - bse
+  - forecasting
+  - probability-calibration
+  - backtesting
+  - risk-management
+  - python
+abstract: >-
+  An open-source, paper-only AI quantitative research, probability calibration,
+  and transaction-cost-aware backtesting platform focused on Indian equities
+  and indices (NSE/BSE, INR, Asia/Kolkata).

@@ -1,0 +1,9 @@
+{
+  "runtime": "./runtime",
+  "dashboard_python": ".venv/Scripts/python.exe",
+  "market_data_dir": "./data/processed",
+  "paper_only": true,
+  "live_execution_enabled": false,
+  "cpu_threads": 2,
+  "heavy_jobs": 1
+}
