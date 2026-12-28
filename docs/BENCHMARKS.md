@@ -49,7 +49,7 @@ python scripts/run_benchmark.py --horizon 5 --seed 42 --json
 
 ## 2. Historical NSE Research Benchmarks (Archived Studies)
 
-These benchmarks were measured on local pinned NSE EQ archives (`D:/Users/.../TradeIntelRuntime/phase10/lab_a/`) and are preserved as historical reference figures in `research/`:
+These benchmarks were measured on local pinned NSE EQ archives (`<RUNTIME_DIR>/phase10/lab_a/`) and are preserved as historical reference figures in `research/`:
 
 ### 2.1 Opportunity Engine (`research/opportunity_engine`, Dec 2026)
 - **Dataset**: 951,045-row NSE EQ panel (`2020-03-02` to `2023-02-27`), scored over `81` calendar slots / `80` active dates (`2022-10-03` to `2023-01-30`), `128,732` primary scored rows (`116,218` resolved in original evaluation; `116,029` jointly resolved after the 12 Dec integer-paise tick repair affecting `378` event outcomes).

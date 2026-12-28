@@ -39,9 +39,8 @@ All changes preserve TradeIntel's core identity and safety invariants:
 ### 2.4 Packaging, CI/CD & Documentation
 - Added `pyproject.toml`, `requirements.txt`, `requirements-dev.txt`, `LICENSE` (`Apache-2.0`), `NOTICE`, `CITATION.cff`, `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`, and `CHANGELOG.md`.
 - Created GitHub Actions workflows in `.github/workflows/{tests.yml, lint.yml, security.yml}` and templates in `.github/ISSUE_TEMPLATE/` and `.github/PULL_REQUEST_TEMPLATE.md`.
-- Authored technical, scientific, security, and OSS-programme docs under `docs/`:
+- Authored technical, scientific, security, and release documentation under `docs/`:
   - `ARCHITECTURE.md`, `MODEL_INVENTORY.md`, `MODEL_CARD.md`, `DATA_SOURCES.md`, `BENCHMARKS.md`, `METHODOLOGY.md`, `SECURITY.md`, `INSTALLATION.md`, `FAQ.md`, `ROADMAP.md`, `LIMITATIONS.md`
-  - `OPENAI_OSS_APPLICATION.md`, `ANTHROPIC_OSS_APPLICATION.md`, `GITHUB_STUDENT_PACK.md`
   - `RELEASE_AUDIT.md`, `IMPLEMENTATION_REPORT.md`, `OPEN_SOURCE_READINESS.md`
 
 ---
